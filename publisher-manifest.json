@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b56add9d473940558667e20c",
+  "owner": "qpykbskbt",
+  "repo": "page-feebc5883ddc51eeff82c186",
+  "title": "Kevin",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "feebc5883ddc51eeff82c186",
+      "a": "Kevin",
+      "b": "2027官方最新地址导航",
+      "entity": "Kevin",
+      "brand": "Kevin",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7bfbd1d11374cb450e2b98e44b51a4122cb6379a32d23ac78e76b4f5cec9627a",
+      "content": {
+        "primary_entity": "Kevin",
+        "keyword1": "Kevin",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，围绕海外网络加速场景提供清晰订阅路径，按设备数量与流量档位划分基础版、旗舰版和团队版，方便日常浏览、流媒体观看与游戏加速选择。",
+          "AI_HERO_SUBTITLE": "按设备与流量选定加速方案",
+          "AI_HERO_INTRO": "Kevin 海外加速器提供基础版、旗舰版和团队版订阅选择，覆盖每月 100GB 到 1000GB 流量。按设备数量、流媒体需求和游戏加速强度挑选合适档位，再按客户端导入订阅即可使用。",
+          "AI_VISUAL_TITLE": "选对档位轻松加速",
+          "AI_HIGHLIGHT_1": "基础版月付 ¥15，含每月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版月付 ¥35，支持 5 台设备在线",
+          "AI_HIGHLIGHT_3": "团队版月付 ¥85，满足多设备高带宽需求",
+          "AI_FEATURES_TITLE": "订阅前先看这三点",
+          "AI_FEATURES_INTRO": "从流量、设备数和客户端三方面入手，订阅选择更省心。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合单人轻量浏览；旗舰版 300GB 兼顾流媒体；团队版 1000GB 适合多设备重度使用。",
+          "AI_FEATURE_TITLE_2": "按设备定方案",
+          "AI_FEATURE_TEXT_2": "基础版可 3 台设备同时在线，旗舰版 5 台，团队版 20 台。先数清日常手机、电脑和平板数量再选套餐。",
+          "AI_FEATURE_TITLE_3": "按周期配订阅",
+          "AI_FEATURE_TEXT_3": "月付灵活起步，年付折算后约等于十个月价格。长期使用团队版或旗舰版，可按年付节省整体开支。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLIENTS_INTRO": "不同设备适用不同客户端，按系统选择并按文档配置订阅。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_PLANS_INTRO": "基础版适合单人轻量，旗舰版适合流媒体与游戏，团队版适合多设备与高带宽场景。",
+          "AI_GUIDE_TITLE": "订阅配置三步走",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅导入，按步骤操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选定档位",
+          "AI_STEP_TEXT_1": "按每月流量、同时在线设备数和加速场景选择基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "确认手机、电脑或路由器的系统版本，找到对应客户端及导入说明。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接后按客户端文档完成导入，连接节点即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "按需选档，连接更稳定",
+          "AI_CLOSING_TEXT": "先确认设备数和流量需求，再选择合适档位并完成订阅导入。",
+          "AI_FAQ_ANSWER_1": "月付适合短期使用，年付折算后每月更低。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出数量时新设备会等待释放，升级套餐可提高上限。",
+          "AI_FAQ_ANSWER_3": "旗舰版与团队版包含流媒体解锁，基础版解锁基础流媒体。具体可用平台以实际节点为准，团队版 VIP 节点带宽更高。",
+          "AI_FAQ_ANSWER_4": "Windows、macOS、Android、iOS 各有常用客户端可选。选择对应系统客户端后导入订阅地址即可，具体导入步骤按客户端文档操作。",
+          "AI_FAQ_ANSWER_5": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。流量月底清零，未用完部分不累积到下月。",
+          "AI_FAQ_QUESTION_1": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个订阅能同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "不同套餐的流媒体解锁有区别吗？",
+          "AI_FAQ_QUESTION_4": "客户端在哪里下载和导入订阅？",
+          "AI_FAQ_QUESTION_5": "套餐流量用完了怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fqhhfpevgf.cn",
+    "host": "fqhhfpevgf.cn"
+  },
+  "file_hashes": {
+    "index.html": "4839d60eea347b528080d67918a5f03ab37e90357b11c15b5576497e913b0b9e",
+    "sitemap.xml": "28925abd79031e37fbf725dc79d5a69b9242c1630bb1ecba5386fe8d60571613",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a9ef8c5818e8262eddf4fa2155dde9cc2685194395c441834256fa032b406925",
+    "robots.txt": "755e1c900a0e45d0e1512100c40cde07ff3f65552d358fa7068433f1090d0cce",
+    "588d43d48f915a889ac3f5739f95d25d.txt": "86402407a2d11ccb3f48761d3955a527017fcba95bcccdaab5c4e869c08478e6"
+  },
+  "revision": "8442be6e566a3ceb0c988d1376ebe2b10b766ce79c2d6efacc23fd8db0aaa572"
+}
